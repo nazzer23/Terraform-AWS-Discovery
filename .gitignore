@@ -1,0 +1,38 @@
+# ── AWS ingested data (contains account-specific IDs) ────────────────────────
+imported/
+
+# ── Generated Terraform files (re-creatable from imported/) ──────────────────
+generated/
+
+# ── Reconciliation reports ────────────────────────────────────────────────────
+report/
+
+# ── Terraform working files ───────────────────────────────────────────────────
+**/.terraform/
+**/.terraform.lock.hcl
+*.tfstate
+*.tfstate.backup
+*.tfplan
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# ── OS noise ──────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Editor / IDE ──────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
